@@ -1,0 +1,5 @@
+car
+van
+truck
+bus
+freight_car
