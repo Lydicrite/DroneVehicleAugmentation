@@ -1,0 +1,109 @@
+{
+  "root": "../datasets/DroneVehicle",
+  "white_border": 100,
+  "annotation_coordinates": "padded",
+  "splits": {
+    "train": {
+      "rgb": "train/trainimg",
+      "ir": "train/trainimgr",
+      "rgb_labels": "train/trainlabel",
+      "ir_labels": "train/trainlabelr"
+    },
+    "val": {
+      "rgb": "val/valimg",
+      "ir": "val/valimgr",
+      "rgb_labels": "val/vallabel",
+      "ir_labels": "val/vallabelr"
+    },
+    "test": {
+      "rgb": "test/testimg",
+      "ir": "test/testimgr",
+      "rgb_labels": "test/testlabel",
+      "ir_labels": "test/testlabelr"
+    }
+  },
+  "height_groups": {
+    "train/14724": "80m",
+    "train/17461": "100m",
+    "train/12739": "120m",
+    "test/07795": "80m",
+    "val/00965": "100m",
+    "train/14602": "120m",
+    "val/01384": "80m",
+    "train/16432": "100m",
+    "train/16722": "120m"
+  },
+  "color_references": [],
+  "height_groups_source": [
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "80m",
+      "pair": "train/14724",
+      "image_similarity": 0.994619
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "100m",
+      "pair": "train/17461",
+      "image_similarity": 0.996119
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "120m",
+      "pair": "train/12739",
+      "image_similarity": 0.998776
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "80m",
+      "pair": "test/07795",
+      "image_similarity": 0.990507
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "100m",
+      "pair": "val/00965",
+      "image_similarity": 0.997699
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "120m",
+      "pair": "train/14602",
+      "image_similarity": 0.995671
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "80m",
+      "pair": "val/01384",
+      "image_similarity": 0.993597
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "100m",
+      "pair": "train/16432",
+      "image_similarity": 0.998242
+    },
+    {
+      "source": "https://arxiv.org/pdf/2003.02437",
+      "figure": 5,
+      "height": "120m",
+      "pair": "train/16722",
+      "image_similarity": 0.995326
+    }
+  ],
+  "verified_density": {
+    "training_label_sha256": "dfe8f5acee90a5987a28472f8e86a826f99a9f6842cb7014fb8d9e91b31ff8e4",
+    "counts": {
+      "rgb": 206,
+      "ir": 206
+    }
+  }
+}

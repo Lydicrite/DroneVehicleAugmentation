@@ -1,0 +1,9 @@
+{
+  "profile": "full",
+  "seed": 8,
+  "visibility": 0.30,
+  "min_side": 2.0,
+  "max_attempts": 5,
+  "probabilities": {"Mosaic": 0.15, "AlphaPatchMix": 0.10, "geometry": 0.35, "photometry": 0.30},
+  "weights": {}
+}

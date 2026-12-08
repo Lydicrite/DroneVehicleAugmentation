@@ -1,0 +1,40 @@
+# Локальные данные, окружение и результаты запусков
+/.venv/
+/venv/
+/datasets/
+/runs/
+/docs/*.pdf
+
+# Пресеты пользователя, настройки интерфейса и файлы блокировки
+processing_presets.json
+*.ui.json
+.processing_presets.lock
+/.env
+/.env.*
+
+# Кеши Python и инструменты разработки
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+/.coverage
+/htmlcov/
+/build/
+/dist/
+*.egg-info/
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store
+
+# Архивы, модели и контрольные точки вне стандартных папок
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.safetensors
